@@ -1,4 +1,9 @@
-## Hi there 👋
+# Hi there, I'm Marcial! 👋 👋
+
+**Student of Statistics and Informatics Engineering**  
+🏛️ *Universidad Nacional Agraria La Molina (UNALM)*
+
+I am passionate about bridging the gap between rigorous statistical theory and the financial world. I focus on building data-driven solutions for financial risk assessment and economic modeling.
 
 <!--
 **Marcial03reyes/Marcial03reyes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
